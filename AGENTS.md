@@ -14,14 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__toggle` `.nav__menu` `.nav__close`
-  - `section-script:works`: `.works__cell` `.works__card` `.works__status` `data-filter` `data-tags` `data-template`
-  - `scene-script:works`: `.works__grid` `.works__plate` `.works__frame`
-  - `scene-script:clients`: `data-row-loop`
-  - `scene-script:method`: `.method__track` `.method__frame` `.method__stage`
-  - `scene-script:crew`: `.crew__grid` `.crew__card`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Not what` is 8, `a brand says.` is 13, `What stays` is 10, `in the room.` is 12, `The Amber Hour` is 14, `hello@sillage.example` is 21.
 - The wordmark is HTML text, one span per letter with a data-glyph copy for the trail: change the letters in both the hero and the footer and set --len to the number of letters.
 - The works filter matches each card's data-tags against the buttons' data-filter values: keep them in sync when you change the categories.
