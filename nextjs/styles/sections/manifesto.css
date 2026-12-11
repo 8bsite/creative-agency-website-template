@@ -1,0 +1,13 @@
+/* section:manifesto: from the HTML version's <style data-8b-part="section:manifesto"> block */
+@layer template.sections {
+  #manifesto { position: relative; overflow-x: clip; padding: clamp(56px, 8vw, 120px) var(--space-1) var(--space-2); }
+  #manifesto .manifesto__stack { container-type: inline-size; display: flex; flex-direction: column; }
+  #manifesto .manifesto__line { display: block; white-space: nowrap; font-size: min(17vw, calc(100cqi / (var(--len) * .7))); line-height: .9; }
+  #manifesto .manifesto__body { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; margin-top: clamp(48px, 7vw, 104px); }
+  #manifesto .manifesto__lead { grid-column: 1 / span 6; }
+  #manifesto .manifesto__copy { grid-column: 8 / span 5; display: grid; gap: 1em; }
+  #manifesto .manifesto__verbs { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin-top: clamp(48px, 6vw, 88px); padding-top: 14px; border-top: 1px solid var(--color-2); }
+  @media (max-width: 860px) {
+    #manifesto .manifesto__lead, #manifesto .manifesto__copy { grid-column: 1 / -1; }
+  }
+}

@@ -1,0 +1,17 @@
+/* scene:method: from the HTML version's <style data-8b-part="scene:method"> block */
+@property --method-pin { syntax: '<number>'; inherits: true; initial-value: 0; }
+@layer template.scenes {
+[data-8b-live] #method { padding-block: 0; view-timeline: --method-t block; view-timeline-inset: 0; }
+[data-8b-live] #method::after { content: ""; display: block; height: var(--method-distance, 0px); }
+[data-8b-live] #method .method__stage { position: sticky; top: 0; display: flex; flex-direction: column; justify-content: center; min-height: 100svh; padding-block: 76px 28px; }
+[data-8b-live] #method .method__track { display: flex; width: max-content; gap: clamp(20px, 3vw, 44px); margin-top: clamp(22px, 3vh, 40px); animation-name: method-travel; animation-timeline: --method-t; animation-range: cover 100vh cover calc(100vh + max(1px, var(--method-distance, 0px))); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #method .method__frame { width: min(52vw, 92vh); }
+[data-8b-live] #method .method__photo { aspect-ratio: 16 / 9; }
+[data-8b-live] #method .method__stage { animation-name: method-pin; animation-timeline: --method-t; animation-range: cover 100vh cover calc(100vh + max(1px, var(--method-distance, 0px))); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #method .method__photo img { --method-t-in: clamp(0, (var(--method-pin) * var(--method-d, 0) - var(--method-x, 0) + var(--method-w, 1)) / (var(--method-w, 1) / 2), 1); --method-e: calc(1 - (1 - var(--method-t-in)) * (1 - var(--method-t-in))); translate: calc(7% * (1 - var(--method-e))) 0px; scale: calc(1.24 - .24 * var(--method-e)); }
+@keyframes method-travel { 0% { translate: 0px 0px; } 100% { translate: calc(-1 * var(--method-distance, 0px)) 0px; } }
+@keyframes method-pin { 0% { --method-pin: 0; } 100% { --method-pin: 1; } }
+@media (max-width: 860px) {
+  [data-8b-live] #method .method__frame { width: 82vw; }
+}
+}

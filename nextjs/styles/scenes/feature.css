@@ -1,0 +1,23 @@
+/* scene:feature: from the HTML version's <style data-8b-part="scene:feature"> block */
+@layer template.scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-8b-live] #feature { height: 190svh; }
+  }
+}
+@layer template.scenes {
+[data-8b-live] #feature { view-timeline: --feature-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #feature .feature__frame { animation-timeline: --feature-t1; animation-range: cover 0% cover 100vh; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #feature .feature__img { animation-name: feature-img-feature-img-scale, feature-img-feature-img-scale-2; animation-timeline: --feature-t1; animation-range: cover 0% cover 100vh, cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both, forwards; transform: none; }
+[data-8b-live] #feature .feature__title { animation-name: feature-h2-feature-title-translate; animation-timeline: --feature-t1; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes feature-div-feature-frame-clippath-d { 0% { clip-path: inset(0% 33.4%); } 99.998% { clip-path: inset(0% 0.0067%); } 100% { clip-path: inset(0%); } }
+@keyframes feature-div-feature-frame-clippath-m { 0% { clip-path: inset(0% 19%); } 99.998% { clip-path: inset(0% 0.0038%); } 100% { clip-path: inset(0%); } }
+@keyframes feature-img-feature-img-scale { 0% { scale: 1.32; } 100% { scale: 1.1; } }
+@keyframes feature-h2-feature-title-translate { 0% { translate: 38% 0px; } 100% { translate: 0px 0px; } }
+@keyframes feature-img-feature-img-scale-2 { 0% { scale: 1.1; } 100% { scale: 1; } }
+@media (min-width: 900px) {
+  [data-8b-live] #feature .feature__frame { animation-name: feature-div-feature-frame-clippath-d; }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #feature .feature__frame { animation-name: feature-div-feature-frame-clippath-m; }
+}
+}

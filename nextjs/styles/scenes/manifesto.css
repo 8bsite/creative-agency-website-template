@@ -1,0 +1,12 @@
+/* scene:manifesto: from the HTML version's <style data-8b-part="scene:manifesto"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power1-inout: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); }
+[data-8b-live] #manifesto { view-timeline: --manifesto-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #manifesto .manifesto__stack > span:nth-of-type(-n+4) { animation-timeline: --manifesto-t1; animation-timing-function: var(--ease-power1-inout); animation-fill-mode: both; transform: none; }
+[data-8b-live] #manifesto .manifesto__stack > span:nth-of-type(1) { animation-name: manifesto-span-manifesto-line-translate; animation-range: cover 0% cover 72.1443vh; }
+[data-8b-live] #manifesto .manifesto__stack > span:nth-of-type(2) { animation-name: manifesto-span-manifesto-line-translate-2; animation-range: cover 5.9519vh cover 78.0962vh; }
+[data-8b-live] #manifesto .manifesto__stack > span:nth-of-type(3) { animation-name: manifesto-span-manifesto-line-translate; animation-range: cover 11.9038vh cover 84.0481vh; }
+[data-8b-live] #manifesto .manifesto__stack > span:nth-of-type(4) { animation-name: manifesto-span-manifesto-line-translate-2; animation-range: cover 17.8557vh cover 90vh; }
+@keyframes manifesto-span-manifesto-line-translate { 0% { translate: -80% 0px; } 100% { translate: 0px 0px; } }
+@keyframes manifesto-span-manifesto-line-translate-2 { 0% { translate: 80% 0px; } 100% { translate: 0px 0px; } }
+}

@@ -1,0 +1,34 @@
+/* scene:footer: from the HTML version's <style data-8b-part="scene:footer"> block */
+@property --footer-mark-streak { syntax: '<number>'; inherits: true; initial-value: 0; }
+@layer template.scenes {
+[data-8b-live] #footer { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #footer .m-mark > span:nth-of-type(-n+7) { animation-timeline: --footer-t1; animation-range: cover 0% cover calc(100% - 100vh); animation-fill-mode: both; transform: none; --mark-streak: var(--footer-mark-streak); }
+[data-8b-live] #footer .m-mark > span:nth-of-type(1) { animation-name: footer-span-m-mark-glyph-translate, footer-span-m-mark-glyph---mark-streak; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #footer .m-mark > span:nth-of-type(2) { animation-name: footer-span-m-mark-glyph-translate-2, footer-span-m-mark-glyph---mark-streak-2; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #footer .m-mark > span:nth-of-type(3) { animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #footer .m-mark > span:nth-of-type(4) { animation-name: footer-span-m-mark-glyph-translate-4, footer-span-m-mark-glyph---mark-streak-4; animation-timing-function: linear, cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #footer .m-mark > span:nth-of-type(5) { animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #footer .m-mark > span:nth-of-type(6) { animation-name: footer-span-m-mark-glyph-translate-6, footer-span-m-mark-glyph---mark-streak-2; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #footer .m-mark > span:nth-of-type(7) { animation-name: footer-span-m-mark-glyph-translate-7, footer-span-m-mark-glyph---mark-streak; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+@keyframes footer-span-m-mark-glyph-translate { 0% { translate: -42vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-m-mark-glyph---mark-streak { 0% { --footer-mark-streak: 2.2; } 100% { --footer-mark-streak: 0; } }
+@keyframes footer-span-m-mark-glyph-translate-2 { 0% { translate: -28vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-m-mark-glyph---mark-streak-2 { 0% { --footer-mark-streak: calc(1.8666 + .000067); } 100% { --footer-mark-streak: 0; } }
+@keyframes footer-span-m-mark-glyph-translate-3-d { 0% { translate: -14vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-m-mark-glyph-translate-3-m { 0% { translate: -115.902% 0px; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-m-mark-glyph---mark-streak-3 { 0% { --footer-mark-streak: calc(1.5333 + .000033); } 100% { --footer-mark-streak: 0; } }
+@keyframes footer-span-m-mark-glyph-translate-4 { 0% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 100% { translate: 0px 0px; } }
+@keyframes footer-span-m-mark-glyph---mark-streak-4 { 0% { --footer-mark-streak: 1.2; } 100% { --footer-mark-streak: 0; } }
+@keyframes footer-span-m-mark-glyph-translate-5-d { 0% { translate: 14vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-m-mark-glyph-translate-5-m { 0% { translate: 105.131% 0px; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-m-mark-glyph-translate-6 { 0% { translate: 28vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-m-mark-glyph-translate-7 { 0% { translate: 42vw 0px; } 100% { translate: 0px 0px; } }
+@media (min-width: 861px) {
+  [data-8b-live] #footer .m-mark > span:nth-of-type(3) { animation-name: footer-span-m-mark-glyph-translate-3-d, footer-span-m-mark-glyph---mark-streak-3; }
+  [data-8b-live] #footer .m-mark > span:nth-of-type(5) { animation-name: footer-span-m-mark-glyph-translate-5-d, footer-span-m-mark-glyph---mark-streak-3; }
+}
+@media (max-width: 860px) {
+  [data-8b-live] #footer .m-mark > span:nth-of-type(3) { animation-name: footer-span-m-mark-glyph-translate-3-m, footer-span-m-mark-glyph---mark-streak-3; }
+  [data-8b-live] #footer .m-mark > span:nth-of-type(5) { animation-name: footer-span-m-mark-glyph-translate-5-m, footer-span-m-mark-glyph---mark-streak-3; }
+}
+}

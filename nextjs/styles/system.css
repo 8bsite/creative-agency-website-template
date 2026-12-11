@@ -1,0 +1,51 @@
+/* system: from the HTML version's <style data-8b-part="system"> block */
+@layer template.atoms {
+.m-text { font-family: var(--font-2); font-size: 17px; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-2); font-size: clamp(32px, 4vw, 58px); font-weight: 700; line-height: .96; letter-spacing: -.02em; text-transform: uppercase; font-style: normal; }
+.m-text-3 { font-family: var(--font-2); font-size: 12px; font-weight: 600; line-height: 1.35; letter-spacing: .035em; text-transform: uppercase; font-style: normal; }
+.m-text-4 { font-family: var(--font-1); font-size: 96px; font-weight: 300; font-stretch: 125%; line-height: .88; letter-spacing: -.02em; text-transform: uppercase; font-style: normal; }
+.m-text-5 { font-family: var(--font-2); font-size: clamp(19px, 1.65vw, 23px); font-weight: 600; line-height: 1.08; letter-spacing: -.005em; text-transform: uppercase; font-style: normal; }
+.m-text-6 { font-family: var(--font-2); font-size: clamp(21px, 2.1vw, 30px); font-weight: 500; line-height: 1.14; letter-spacing: -.01em; text-transform: uppercase; font-style: normal; }
+.m-text-7 { font-family: var(--font-2); font-size: 15px; font-weight: 400; line-height: 1.45; letter-spacing: 0; text-transform: none; font-style: normal; color: var(--color-3); }
+.m-text-8 { font-family: var(--font-2); font-size: 15px; font-weight: 400; line-height: 1.45; letter-spacing: 0; text-transform: none; font-style: normal; color: var(--color-4); }
+.m-mark { display: flex; justify-content: space-between; color: var(--color-2); font-family: var(--font-1); font-weight: 300; font-stretch: 125%; line-height: .8; letter-spacing: 0; text-transform: uppercase; font-style: normal; }
+.m-mark__glyph { position: relative; display: block; --mark-streak: 0; --mark-cut: 47%; }
+.m-mark__glyph:nth-child(4n+1) { --mark-cut: 38%; }
+.m-mark__glyph:nth-child(4n+2) { --mark-cut: 58%; }
+.m-mark__glyph:nth-child(4n+3) { --mark-cut: 44%; }
+.m-mark__ink { position: relative; display: block; -webkit-text-stroke: .02em var(--color-1); paint-order: stroke fill; }
+.m-mark__ink::before {
+  content: attr(data-glyph); position: absolute; left: 0; top: 0; z-index: -1;
+  color: var(--color-2); -webkit-text-stroke: 0; translate: -.05em .045em;
+  text-shadow:
+    0 calc(var(--mark-streak) * .16em) 0 color-mix(in srgb, var(--color-2) 60%, transparent),
+    0 calc(var(--mark-streak) * .32em) 0 color-mix(in srgb, var(--color-2) 38%, transparent),
+    0 calc(var(--mark-streak) * .48em) 0 color-mix(in srgb, var(--color-2) 22%, transparent),
+    0 calc(var(--mark-streak) * .64em) 0 color-mix(in srgb, var(--color-2) 10%, transparent);
+}
+.m-mark__ink::after { content: ""; position: absolute; left: -.12em; right: -.04em; top: var(--mark-cut); height: .045em; background: var(--color-1); }
+.m-btn { position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 16px 26px; color: var(--color-2); font-family: var(--font-2); font-size: 12px; font-weight: 600; line-height: 1; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; }
+.m-btn::before, .m-btn::after { content: ""; position: absolute; inset: 0; }
+.m-btn::before { z-index: -2; background: var(--color-2); transition: translate .5s cubic-bezier(.2, .8, .2, 1); }
+.m-btn::after { z-index: -1; background: var(--color-1); border: 1px solid var(--color-2); }
+.m-btn:focus-visible::before { translate: -6px 6px; }
+@media (hover: hover) { .m-btn:hover::before { translate: -6px 6px; } }
+.m-btn-2 { position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 16px 26px; color: var(--color-1); font-family: var(--font-2); font-size: 12px; font-weight: 600; line-height: 1; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; }
+.m-btn-2::before, .m-btn-2::after { content: ""; position: absolute; inset: 0; }
+.m-btn-2::before { z-index: -2; background: var(--color-1); transition: translate .5s cubic-bezier(.2, .8, .2, 1); }
+.m-btn-2::after { z-index: -1; background: var(--color-2); border: 1px solid var(--color-1); }
+.m-btn-2:focus-visible::before { translate: -6px 6px; }
+@media (hover: hover) { .m-btn-2:hover::before { translate: -6px 6px; } }
+.m-btn-3 { position: relative; isolation: isolate; display: inline-flex; align-items: center; min-height: 44px; padding: 10px 14px; font-family: var(--font-2); font-size: clamp(14px, 1.2vw, 17px); font-weight: 600; line-height: 1; letter-spacing: 0; text-transform: uppercase; text-decoration: none; }
+.m-btn-3::before { content: ""; position: absolute; inset: 0; z-index: -1; background: currentColor; opacity: 0; translate: 0 0; transition: translate .5s cubic-bezier(.2, .8, .2, 1), opacity .2s; }
+.m-btn-3[aria-pressed="true"] { background: var(--color-2); color: var(--color-1); }
+.m-btn-3:focus-visible { outline-offset: -5px; }
+.m-btn-3:focus-visible::before { opacity: .14; translate: -5px 5px; }
+@media (hover: hover) { .m-btn-3:hover::before { opacity: .14; translate: -5px 5px; } }
+.m-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; transition: text-shadow .35s ease; }
+.m-link:focus-visible { text-shadow: -.06em .06em 0 color-mix(in srgb, currentColor 30%, transparent); }
+@media (hover: hover) { .m-link:hover { text-shadow: -.06em .06em 0 color-mix(in srgb, currentColor 30%, transparent); } }
+.m-link-2 { color: inherit; font-family: var(--font-2); font-size: clamp(14px, 1.25vw, 18px); font-weight: 600; line-height: 1; letter-spacing: 0; text-transform: uppercase; font-style: normal; text-decoration: none; transition: text-shadow .35s ease; }
+.m-link-2:focus-visible { text-shadow: -.07em .07em 0 color-mix(in srgb, currentColor 32%, transparent); }
+@media (hover: hover) { .m-link-2:hover { text-shadow: -.07em .07em 0 color-mix(in srgb, currentColor 32%, transparent); } }
+}

@@ -1,0 +1,7 @@
+/* scene:clients: from the HTML version's <style data-8b-part="scene:clients"> block */
+@layer template.scenes {
+[data-8b-live] #clients .clients__track { flex-wrap: nowrap; width: max-content; padding-inline: 0; animation: clients-run 46s linear infinite; }
+[data-8b-live] #clients .clients__row:hover .clients__track,
+[data-8b-live] #clients .clients__row:focus-within .clients__track { animation-play-state: paused; }
+@keyframes clients-run { to { transform: translate3d(-50%, 0, 0); } }
+}

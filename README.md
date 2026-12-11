@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Turn this template into the site for <my agency or production house: name, what we make, for whom, eight projects with client, title and discipline, one featured case, services, process, studio space if any, team and roles, offices, contacts, showreel link>. Replace the wordmark in hero and footer first. Motion is CSS scroll-driven animation plus the inline motion kit: keep the gate script, section ids, data-8b-* attributes and AGENTS.md's classes; add no library. Set each width filling line's length number to its character count and match project tags to the filters. Never invent clients, prices, addresses, headcount or contacts; ask me.
 ```
 
-Vibe coding this creative agency website template for Claude Code, Cursor or Codex starts with the wordmark. Its letters appear twice, in the hero and footer, one span per letter with a data-glyph copy, and the --len number must match the letter count. Next replace the eight projects, ten client names and six team members, keeping project tags in step with the filter buttons. Rename no section ids, data-8b-motion attributes or classes AGENTS.md lists, and keep hero before manifesto and works before feature: each pair shares one scroll hand-off. [A well-briefed agent](https://8b.com/templates/vibe-coding/) should ask for clients you may name, headcount, studio specs, addresses and contacts instead of inventing them.
+Vibe coding this creative agency website template for Claude Code, Cursor or Codex starts with the wordmark. Its letters appear twice, in the hero and footer, one span per letter with a data-glyph copy, and the --len number must match the letter count. Next replace the eight projects, ten client names and six team members, keeping project tags in step with the filter buttons. Rename no section ids, data-8b-motion attributes or classes AGENTS.md lists, and keep hero before manifesto and works before feature: each pair shares one scroll hand-off. A well-briefed agent working from an [AI agent landing page template](https://8b.com/templates/vibe-coding/) should ask for clients you may name, headcount, studio specs, addresses and contacts instead of inventing them.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=creative-agency-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -66,7 +66,7 @@ No. The contact section is a width-filling email address and four desks with nam
 No. The scroll scenes are CSS scroll-driven animations, and a short inline script measures the page and smooths the mouse wheel. Nothing changes for the visitor, and the page loads 26 KB of code gzipped against 71 KB for the GSAP build. Keep the gate script, the section ids, the data-8b-motion attributes, project tags matching the filters and each --len equal to its line's length.
 
 **Can I use it as a marketing agency website template?**  
-Yes, for a creative-led marketing agency. The service rows already carry creative strategy, campaign concepts, social strategy, editorial calendars and launch planning, and the filter buttons cover campaign, social and activation work. It has no pricing and no lead form, so add those yourself if you sell on performance.
+Yes, for a creative-led marketing agency. The service rows already carry creative strategy, campaign concepts, social strategy, editorial calendars and launch planning, and the filter buttons cover campaign, social and activation work. It has no pricing and no lead form, so add those yourself if you sell on performance. The nextjs folder holds this design as a Next.js project with its scroll scenes still in CSS, so it also counts among [React animated website templates](https://8b.com/templates/animated-nextjs/).
 
 ## Is it the right base?
 
@@ -75,6 +75,15 @@ This base is right when the pitch is taste plus the means to shoot it: a creativ
 ## Before you publish
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/creative-agency-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

@@ -1,0 +1,21 @@
+/* base: from the HTML version's <style data-8b-part="base"> block */
+@font-face { font-family: "Mozilla Headline Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 115.8%; ascent-override: 82%; descent-override: 22.4%; line-gap-override: 0%; }
+@font-face { font-family: "Instrument Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 97.8%; ascent-override: 99.2%; descent-override: 25.6%; line-gap-override: 0%; }
+@font-face { font-family: "Instrument Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 101%; ascent-override: 96.1%; descent-override: 24.8%; line-gap-override: 0%; }
+@layer template.base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: var(--8b-keep, 100%); text-size-adjust: 100%; }
+  body { margin: 0; background: var(--color-1); color: var(--color-2); overflow-x: clip; }
+  h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
+  ul, ol { margin: 0; padding: 0; list-style: none; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; }
+  :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  [data-8b-motion~="trail"] {
+    text-shadow:
+      calc(var(--motion-trail, 0) * -.07em) calc(var(--motion-trail, 0) * .05em) 0 color-mix(in srgb, currentColor 42%, transparent),
+      calc(var(--motion-trail, 0) * -.14em) calc(var(--motion-trail, 0) * .1em) 0 color-mix(in srgb, currentColor 22%, transparent),
+      calc(var(--motion-trail, 0) * -.21em) calc(var(--motion-trail, 0) * .15em) 0 color-mix(in srgb, currentColor 10%, transparent);
+  }
+}

@@ -1,0 +1,16 @@
+/* section:crew: from the HTML version's <style data-8b-part="section:crew"> block */
+@layer template.sections {
+  #crew { position: relative; overflow-x: clip; padding: var(--space-2) var(--space-1); }
+  #crew .crew__head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; align-items: end; padding-bottom: clamp(36px, 5vw, 64px); }
+  #crew .crew__head h2 { grid-column: 1 / span 7; }
+  #crew .crew__head p { grid-column: 9 / span 4; }
+  #crew .crew__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(40px, 5vw, 64px) clamp(16px, 2.5vw, 32px); }
+  #crew .crew__card { display: grid; gap: 6px; align-content: start; background: var(--color-1); }
+  #crew .crew__photo { overflow: hidden; aspect-ratio: 4 / 5; margin-bottom: 10px; background: var(--color-5); }
+  #crew .crew__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  #crew .crew__more { margin-top: clamp(40px, 5vw, 64px); padding-top: 14px; border-top: 1px solid var(--color-2); }
+  @media (max-width: 860px) {
+    #crew .crew__head h2, #crew .crew__head p { grid-column: 1 / -1; }
+    #crew .crew__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+}

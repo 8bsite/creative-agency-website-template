@@ -1,0 +1,19 @@
+/* section:navigation: from the HTML version's <style data-8b-part="section:navigation"> block */
+@layer template.sections {
+  #navigation { position: fixed; inset: 0 0 auto 0; z-index: 50; color: var(--color-2); transition: background-color .35s ease, color .35s ease; }
+  #navigation[data-solid] { background: var(--color-2); color: var(--color-1); }
+  #navigation .nav__bar { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); height: 52px; padding-inline: var(--space-1); }
+  #navigation .nav__list { display: flex; gap: clamp(16px, 2.2vw, 30px); }
+  #navigation .nav__list--end { margin-left: auto; }
+  #navigation .nav__toggle { display: none; margin-left: auto; margin-right: -14px; }
+  #navigation .nav__menu { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; gap: 28px; padding: 0 var(--space-1) 32px; overflow-y: auto; background: var(--color-2); color: var(--color-1); }
+  #navigation .nav__menu[hidden] { display: none; }
+  #navigation .nav__menu-head { display: flex; align-items: center; justify-content: space-between; height: 52px; margin-right: -14px; }
+  #navigation .nav__menu-list { display: grid; gap: 10px; }
+  #navigation .nav__menu-list .m-link-2 { font-size: clamp(34px, 10vw, 56px); }
+  #navigation .nav__menu-foot { margin-top: auto; display: grid; gap: 6px; }
+  @media (max-width: 860px) {
+    #navigation .nav__list { display: none; }
+    #navigation .nav__toggle { display: inline-flex; }
+  }
+}

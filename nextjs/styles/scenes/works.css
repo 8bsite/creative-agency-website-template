@@ -1,0 +1,48 @@
+/* scene:works: from the HTML version's <style data-8b-part="scene:works"> block */
+@layer template.scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-8b-live] #works .works__echo { position: absolute; inset: 0; z-index: -1; background: var(--color-2); pointer-events: none; }
+    [data-8b-live] #works .works__echo--2 { background: var(--color-5); }
+  }
+}
+@layer template.scenes {
+[data-8b-live] #works .m-text-2 { --motion-trail: 0; }
+[data-8b-live] #works .works__bar { top: 52px; }
+[data-8b-live] #works { timeline-scope: --works-t2, --works-t3, --works-t4, --works-t5, --works-t6, --works-t7, --works-t8, --works-t9; view-timeline: --works-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #works .works__grid > li > .works__plate { view-timeline-inset: 0; }
+[data-8b-live] #works .works__grid > li:nth-of-type(1) > .works__plate { view-timeline: --works-t2 block; }
+[data-8b-live] #works .works__grid > li:nth-of-type(2) > .works__plate { view-timeline: --works-t3 block; }
+[data-8b-live] #works .works__grid > li:nth-of-type(3) > .works__plate { view-timeline: --works-t4 block; }
+[data-8b-live] #works .works__grid > li:nth-of-type(4) > .works__plate { view-timeline: --works-t5 block; }
+[data-8b-live] #works .works__grid > li:nth-of-type(5) > .works__plate { view-timeline: --works-t6 block; }
+[data-8b-live] #works .works__grid > li:nth-of-type(6) > .works__plate { view-timeline: --works-t7 block; }
+[data-8b-live] #works .works__grid > li:nth-of-type(8) > .works__plate { view-timeline: --works-t8 block; }
+[data-8b-live] #works .works__grid > li:nth-of-type(7) > .works__plate { view-timeline: --works-t9 block; }
+[data-8b-live] #works .works__grid > li > .works__plate > span:nth-child(-n+2) { animation-range: cover 0% cover 50%; animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #works .works__grid > li:nth-of-type(1) > .works__plate > span:nth-child(-n+2) { animation-timeline: --works-t2; }
+[data-8b-live] #works .works__grid > li:nth-of-type(2) > .works__plate > span:nth-child(-n+2) { animation-timeline: --works-t3; }
+[data-8b-live] #works .works__grid > li:nth-of-type(3) > .works__plate > span:nth-child(-n+2) { animation-timeline: --works-t4; }
+[data-8b-live] #works .works__grid > li:nth-of-type(4) > .works__plate > span:nth-child(-n+2) { animation-timeline: --works-t5; }
+[data-8b-live] #works .works__grid > li:nth-of-type(5) > .works__plate > span:nth-child(-n+2) { animation-timeline: --works-t6; }
+[data-8b-live] #works .works__grid > li:nth-of-type(6) > .works__plate > span:nth-child(-n+2) { animation-timeline: --works-t7; }
+[data-8b-live] #works .works__grid > li:nth-of-type(8) > .works__plate > span:nth-child(-n+2) { animation-timeline: --works-t8; }
+[data-8b-live] #works .works__grid > li:nth-of-type(7) > .works__plate > span:nth-child(-n+2) { animation-timeline: --works-t9; }
+@keyframes works-li-works-card-translate { 0% { translate: 0px 0px; } 100% { translate: 0px -16vh; } }
+@keyframes works-li-works-card-scale { 0% { scale: 1; } 100% { scale: 0.94; } }
+@keyframes works-div-works-plate-span-works-echo-translate-d { 0% { translate: var(--works-div-works-plate-span-works-echo-translate-from, 9.75px) max(-30px, -3.8vh); } 100% { translate: 0px 0px; } }
+@keyframes works-div-works-plate-span-works-echo-translate-m { 0% { translate: 0px max(-30px, -3.8vh); } 100% { translate: 0px 0px; } }
+@keyframes works-div-works-plate-span-works-echo-translate-2-d { 0% { translate: var(--works-div-works-plate-span-works-echo-translate-2-from, 19.5px) max(-60px, -7.6vh); } 100% { translate: 0px 0px; } }
+@keyframes works-div-works-plate-span-works-echo-translate-2-m { 0% { translate: 0px max(-60px, -7.6vh); } 100% { translate: 0px 0px; } }
+@media (min-width: 900px) {
+  [data-8b-live] #works .works__grid > li:nth-of-type(6) { animation-name: works-li-works-card-translate, works-li-works-card-scale; animation-timeline: --works-t1; animation-range: cover calc(100% - 100vh) cover calc(100% - 19.3548vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; transform-origin: 50% 100%; }
+  [data-8b-live] #works .works__grid > li:nth-of-type(7) { animation-name: works-li-works-card-translate, works-li-works-card-scale; animation-timeline: --works-t1; animation-range: cover calc(100% - 90.3226vh) cover calc(100% - 9.6774vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; transform-origin: 50% 100%; }
+  [data-8b-live] #works .works__grid > li:nth-of-type(8) { animation-name: works-li-works-card-translate, works-li-works-card-scale; animation-timeline: --works-t1; animation-range: cover calc(100% - 80.6452vh) cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; transform-origin: 50% 100%; }
+  [data-8b-live] #works .works__grid > li > .works__plate > span:nth-child(2) { animation-name: works-div-works-plate-span-works-echo-translate-d; }
+  [data-8b-live] #works .works__grid > li > .works__plate > span:nth-child(1) { animation-name: works-div-works-plate-span-works-echo-translate-2-d; }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #works .works__grid > li > .works__plate > span:nth-child(2) { animation-name: works-div-works-plate-span-works-echo-translate-m; }
+  [data-8b-live] #works .works__grid > li > .works__plate > span:nth-child(1) { animation-name: works-div-works-plate-span-works-echo-translate-2-m; }
+  [data-8b-live] #works .works__grid > li:last-of-type { animation-name: works-li-works-card-translate, works-li-works-card-scale; animation-timeline: --works-t1; animation-range: cover calc(100% - 100vh) cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; transform-origin: 50% 100%; }
+}
+}
