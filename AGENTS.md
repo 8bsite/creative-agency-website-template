@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Not what` is 8, `a brand says.` is 13, `What stays` is 10, `in the room.` is 12, `The Amber Hour` is 14, `hello@sillage.example` is 21.
 - The wordmark is HTML text, one span per letter with a data-glyph copy for the trail: change the letters in both the hero and the footer and set --len to the number of letters.
 - The works filter matches each card's data-tags against the buttons' data-filter values: keep them in sync when you change the categories.
@@ -46,10 +46,10 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the works filter does nothing (all eight projects stay visible) and the phone Menu button cannot open its overlay; on phones the section links (Work, Expertise, Method, Studio, People, Contact) live only in that overlay, and the footer has only social links and Back to top.
-- Without scroll-driven animation support (Firefox today) or with reduced motion on, the page shows its finished layout: the wordmark stays whole, the projects sit in their grid without the fanned plates, the method steps form a plain grid instead of the sideways track, and the client names wrap into a still wall instead of looping.
+- Without scroll-driven animation support (older browsers) or with reduced motion on, the page shows its finished layout: the wordmark stays whole, the projects sit in their grid without the fanned plates, the method steps form a plain grid instead of the sideways track, and the client names wrap into a still wall instead of looping.
 - The scroll motion is written per item in CSS :nth-of-type rules for the seven letters of the wordmark (the split in the hero, the close in at the footer), the four manifesto lines and the eight project cards: a ninth card or a fifth line stays still, and a wordmark of another length needs those letter rules changed.
 - The stencil slit in the wordmark is drawn in the page colour: while the split wordmark passes over the hero photo the slits show as thin white lines.
 - On phones the width-filling email line in contact is set small (about 20 px) so a long address fits.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Sillage left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Sillage left only in class names.
