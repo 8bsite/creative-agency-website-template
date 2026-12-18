@@ -21,7 +21,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The scene scripts read [data-row-loop] in clients, .method__stage, .method__track and .method__frame in method, .crew__grid and .crew__card in crew, and .works__plate and .works__frame in works: keep these; if one goes missing, that section stays still.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #ffffff (page background, cuts through the wordmark), `--color-2` #0b0b0b (text, rules, buttons, dark services section), `--color-3` #676767 (secondary text), `--color-4` #9b9b9b (spare light grey for small text, defined in the variables but unused by the demo), `--color-5` #cfcfcf (light rules, grey plates behind photos), `--color-6` #2f2f2f (rules on the dark section); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, email, phone, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
